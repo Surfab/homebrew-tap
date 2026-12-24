@@ -1,6 +1,6 @@
 cask "the-silence" do
-    version "1.0.0"
-    sha256 "d043806d994e92b3c5e16ee934b3189451fe05d5b471d5bffa2ece0743eb3f2a"
+    version "1.0.1"
+    sha256 "a112a2b43ce31d3bbdc0a87ed677d4a4677d97e91dca1cdc66501114e201de25"
 
     url "https://github.com/Surfab/the-silence/releases/download/v#{version}/The.Silence-#{version}-arm64.dmg"
 
